@@ -12,27 +12,21 @@ skills/crop-pdf-label-pages/
 └── scripts/crop_pdf_pages.py
 ```
 
-## Install from this private repository
-
-The GitHub account used on the target machine must have access to this repository.
+## Install from this public repository
 
 The easiest option is to ask Codex:
 
 ```text
-Use skill-installer to install crop-pdf-label-pages from the private GitHub repository
+Use skill-installer to install crop-pdf-label-pages from the public GitHub repository
 winkeychow666-source/crop-pdf-label-pages at path skills/crop-pdf-label-pages.
 ```
 
-For a direct installation, authenticate GitHub first and force the installer's Git method:
+For a direct installation, run:
 
 ```bash
-gh auth login
-gh auth setup-git
-
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
   --repo winkeychow666-source/crop-pdf-label-pages \
-  --path skills/crop-pdf-label-pages \
-  --method git
+  --path skills/crop-pdf-label-pages
 ```
 
 The skill is installed into `~/.codex/skills/crop-pdf-label-pages` and becomes available to Codex on the next turn.
