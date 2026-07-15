@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crop PDF Label Pages"
+  short_description: "Crop PDFs to small label page boxes"
+  default_prompt: "Use $crop-pdf-label-pages to crop this PDF to 150 pt by 75 pt pages."
